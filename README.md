@@ -6,8 +6,9 @@ Ban-Tray shows what is left of your Codex, Antigravity and Claude Code limits, f
 
 ## See it in 20 seconds
 
-<!-- VIDEO: delete the line below, then drag the video file here. -->
-_Video coming soon._
+
+https://github.com/user-attachments/assets/fc3cea92-dac3-41c3-932f-90c9b956f3d0
+
 
 ## Get started
 
