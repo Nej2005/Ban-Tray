@@ -84,6 +84,6 @@ cargo build --release --locked
 
 ## License
 
-© 2026 Jenny Hernandez. All rights reserved. Ban-Tray is free to use, but please don't copy or reuse the code. See [LICENSE](LICENSE).
+© 2027 Jenny Hernandez. All rights reserved. Ban-Tray is free to use, but please don't copy or reuse the code. See [LICENSE](LICENSE).
 
 The text uses the [Inter](https://github.com/rsms/inter) font, under the [SIL Open Font License](assets/Inter-OFL.txt).
